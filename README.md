@@ -20,6 +20,3 @@ Runs locally using **FastAPI + SQLite + FAISS**.
 | **Final Packaging** | Optional Dockerfile + docker-compose |
 
 ---
-
-# 📁 Project Structure
-
