@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pdf
+dev.db
+data/*
+!data/raw/.keep
+*.log
+.env
+venv/
+alembic/versions/

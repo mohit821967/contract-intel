@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dev.db
+data/
+scripts/
+prompts/
+eval/
+*.pdf
+alembic/versions/
+.env
